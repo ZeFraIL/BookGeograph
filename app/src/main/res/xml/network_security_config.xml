@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Разрешаем cleartext (HTTP) трафик для gutenberg.org -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">gutenberg.org</domain>
+        <domain includeSubdomains="true">www.gutenberg.org</domain>
+    </domain-config>
+</network-security-config>

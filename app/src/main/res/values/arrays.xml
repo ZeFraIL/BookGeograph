@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="languages">
+        <item>en</item>
+        <item>fr</item>
+        <item>de</item>
+        <item>ru</item>
+        <item>it</item>
+    </string-array>
+
+    <string-array name="cities_names">
+        <item>London</item>
+        <item>Paris</item>
+        <item>Moscow</item>
+        <item>New York</item>
+        <item>Tokyo</item>
+        <item>Berlin</item>
+        <item>Rome</item>
+    </string-array>
+
+    <string-array name="cities_coordinates">
+        <item>51.5074,-0.1278</item> <!-- London -->
+        <item>48.8566,2.3522</item>   <!-- Paris -->
+        <item>55.7558,37.6173</item>  <!-- Moscow -->
+        <item>40.7128,-74.0060</item> <!-- New York -->
+        <item>35.6895,139.6917</item> <!-- Tokyo -->
+        <item>52.5200,13.4050</item>  <!-- Berlin -->
+        <item>41.9028,12.4964</item>  <!-- Rome -->
+    </string-array>
+</resources>

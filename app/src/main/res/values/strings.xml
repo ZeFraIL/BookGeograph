@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">BookGeograph</string>
+    <string name="search_books">Search Books</string>
+    <string name="select_book">Select a book</string>
+    <string name="language">Language</string>
+    <string name="author">Author</string>
+    <string name="years_range">Years (1800-1950)</string>
+    <string name="search">Search</string>
+    <string name="downloading">Downloading...</string>
+    <string name="places_list">Places in the book</string>
+    <string name="no_places">No places found</string>
+</resources>
